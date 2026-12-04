@@ -1,0 +1,12 @@
+Taco-Licious Receipt
+Date: 12/02/2026  10:01 AM
+-------------------
+SINGLE - FLOUR
+ - Chorizo (Extra)
+ - Cheddar (Extra)
+ - onions
+ - Covered in salsa and queso
+Item Price: $6.05
+
+-----------------------
+Total: $6.05

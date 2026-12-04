@@ -1,0 +1,8 @@
+Taco-Licious Receipt
+Date: 12/03/2026  05:30 PM
+-------------------
+LARGE-Water
+Item Price: $3.00
+
+-----------------------
+Total: $3.00

@@ -1,0 +1,14 @@
+Taco-Licious Receipt
+Date: 12/03/2026  08:31 AM
+-------------------
+Chips and Salsa - Habanero
+Item Price: $1.50
+
+THREE_TACO - CORN
+ - Al Pastor
+ - Onion
+ - Cilantro
+Item Price: $7.00
+
+-----------------------
+Total: $8.50

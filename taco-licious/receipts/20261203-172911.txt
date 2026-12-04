@@ -1,0 +1,24 @@
+Taco-Licious Receipt
+Date: 12/03/2026  05:29 PM
+-------------------
+THREE_TACO - HARD_SHELL
+ - Carnitas (Extra)
+ - Pepper Jack (Extra)
+ - lettuce
+ - Tomatoes
+ - Onion
+ - Cilantro
+ - Jalapenos
+ - Pico de Gallo
+ - Sour cream
+ - Covered in salsa and queso
+Item Price: $10.10
+
+Chips and Salsa - Habanero
+Item Price: $1.50
+
+LARGE-Fanta
+Item Price: $3.00
+
+-----------------------
+Total: $14.60

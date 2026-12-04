@@ -1,0 +1,23 @@
+Taco-Licious Receipt
+Date: 12/02/2026  10:53 AM
+-------------------
+SINGLE - FLOUR
+ - Carne Asada (Extra)
+ - Pepper Jack (Extra)
+ - lettuce
+ - Tomatoes
+ - Onion
+ - Cilantro
+ - Pico de Gallo
+ - Sour cream
+ - Covered in salsa and queso
+Item Price: $6.05
+
+MEDIUM-Horchata
+Item Price: $2.50
+
+Chips and Salsa - Habanero
+Item Price: $1.50
+
+-----------------------
+Total: $10.05

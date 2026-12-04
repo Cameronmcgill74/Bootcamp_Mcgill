@@ -1,0 +1,17 @@
+Taco-Licious Receipt
+Date: 12/01/2026  11:01 AM
+-------------------
+SINGLE - FLOUR
+ - Chicken (Extra)
+ - Cheddar
+ - Lettuce
+Item Price: $5.75
+
+coke
+Item Price: $3.00
+
+Chips and Salsa
+Item Price: $1.50
+
+-----------------------
+Total: $10.25

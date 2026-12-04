@@ -1,0 +1,21 @@
+Taco-Licious Receipt
+Date: 12/02/2026  10:57 AM
+-------------------
+SINGLE - BOWL
+ - Al Pastor
+ - Queso Fresco
+ - Sour cream
+ - Covered in salsa and queso
+Item Price: $5.25
+
+THREE_TACO - HARD_SHELL
+ - Chorizo (Extra)
+ - Pepper Jack (Extra)
+ - Covered in salsa and queso
+Item Price: $10.10
+
+LARGE-Water
+Item Price: $3.00
+
+-----------------------
+Total: $18.35

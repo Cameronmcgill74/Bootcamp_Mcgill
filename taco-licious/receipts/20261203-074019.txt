@@ -1,0 +1,18 @@
+Taco-Licious Receipt
+Date: 12/03/2026  07:40 AM
+-------------------
+SINGLE - HARD_SHELL
+ - Carnitas (Extra)
+ - Queso Fresco
+ - Tomatoes
+ - Onion
+ - Jalapenos
+ - Pico de Gallo
+ - Sour cream
+Item Price: $5.75
+
+Chips and Salsa - Salsa Verde
+Item Price: $1.50
+
+-----------------------
+Total: $7.25

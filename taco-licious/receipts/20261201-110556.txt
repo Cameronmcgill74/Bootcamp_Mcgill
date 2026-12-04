@@ -1,0 +1,8 @@
+Taco-Licious Receipt
+Date: 12/01/2026  11:05 AM
+-------------------
+LARGE-sprite
+Item Price: $3.00
+
+-----------------------
+Total: $3.00

@@ -1,0 +1,8 @@
+Taco-Licious Receipt
+Date: 12/02/2026  09:15 AM
+-------------------
+MEDIUM-coke
+Item Price: $2.50
+
+-----------------------
+Total: $2.50

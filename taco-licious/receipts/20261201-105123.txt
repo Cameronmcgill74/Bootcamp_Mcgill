@@ -1,0 +1,9 @@
+Taco-Licious Receipt
+Data:12/01/2026  10:51 AM
+-------------------
+SINGLE - FLOUR
+ - Chicken (Extra)
+ - Cheddar
+ - Lettuce -$5.75
+-----------------------
+Total: $5.75

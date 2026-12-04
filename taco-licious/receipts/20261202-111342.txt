@@ -1,0 +1,57 @@
+Taco-Licious Receipt
+Date: 12/02/2026  11:13 AM
+-------------------
+THREE_TACO - BOWL
+ - Pollo (Chicken) (Extra)
+ - Pepper Jack
+ - lettuce
+ - Cilantro
+ - Jalapenos
+Item Price: $9.50
+
+LARGE-Jarritos
+Item Price: $3.00
+
+BURRITO - FLOUR
+ - Carne Asada (Extra)
+ - Monterey Jack (Extra)
+ - Tomatoes
+ - Cilantro
+ - Jalapenos
+ - Pico de Gallo
+Item Price: $16.15
+
+LARGE-Fanta
+Item Price: $3.00
+
+Chips and Salsa - Habanero
+Item Price: $1.50
+
+THREE_TACO - CORN
+ - Carne Asada (Extra)
+ - Queso Fresco
+ - lettuce
+ - Onion
+ - Cilantro
+Item Price: $9.50
+
+LARGE-Horchata
+Item Price: $3.00
+
+Chips and Salsa - Salsa Verde
+Item Price: $1.50
+
+BURRITO - HARD_SHELL
+ - Carnitas (Extra)
+ - lettuce
+ - Tomatoes
+ - Onion
+ - Cilantro
+ - Jalapenos
+ - Pico de Gallo
+ - Sour cream
+ - Covered in salsa and queso
+Item Price: $13.00
+
+-----------------------
+Total: $60.15

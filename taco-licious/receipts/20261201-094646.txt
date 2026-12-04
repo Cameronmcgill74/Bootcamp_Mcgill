@@ -1,0 +1,7 @@
+Taco-Licious Receipt
+Data:12/01/2026  09:46 AM
+-------------------
+Chips and Salsa -$1.50
+coke -$3.00
+-----------------------
+Total: $4.50
